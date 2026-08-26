@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="dummy/dummy.csproj" Id="fd0e06ba-caf2-491f-9c9e-7d3e6e95ae43" />
+  <Project Path="RDLC_report/RDLC_report.csproj" />
+</Solution>
