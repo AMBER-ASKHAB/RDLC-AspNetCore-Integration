@@ -23,7 +23,7 @@ namespace dummy
         public double salary { get; set; }
         public override string ToString()
         {
-            return $"Employee ID: {EmployeeID}, Name: {Name}, Age: {Age}, Department: {Department}, Salary: {salary}";
+            return $"Employee ID: {EmployeeID},Age : {Age}, Name: {Name}, Age: {Age}, Department: {Department}, Salary: {salary}";
         }
 
     }
